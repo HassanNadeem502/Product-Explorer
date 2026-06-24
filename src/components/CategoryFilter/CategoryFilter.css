@@ -1,0 +1,19 @@
+.category-filter {
+  width: 250px;
+}
+
+.category-filter select {
+  width: 100%;
+  height: 50px;
+  padding: 0 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background-color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  outline: none;
+}
+
+.category-filter select:focus {
+  border-color: #2563eb;
+}
